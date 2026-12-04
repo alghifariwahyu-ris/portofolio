@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Wahyu Al Ghifari</title>
+<meta name="description" content="Geodesy & Geomatics Engineer (ITB). Survey, aerial and LiDAR mapping, spatial data, and digital project monitoring.">
+<meta property="og:title" content="Muhammad Wahyu Al Ghifari – Geodesy & Geomatics Engineer">
+<meta property="og:description" content="Survey, aerial and LiDAR mapping, spatial data, and digital project monitoring.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315191c'/%3E%3Cpath d='M16 6l9 17H7z' fill='none' stroke='%23d98a4e' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='17' r='2' fill='%23d98a4e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal professional page, calm and exact, a surveyor's work
+   IDEA a topographic map sheet: contours, graticule, title block, legend, scale bar
+   PICTURE a full-width contour map with a survey traverse linking career stations
+   COLOUR white sheet, ink, contour brown, survey blue, plantation green
+   TYPE Barlow Semi Condensed (map lettering) + Barlow
+   LAYOUT map band with the title block in its corner; phone: title block, then map */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11171a);--ink:light-dark(#15191c,#e9ecec);--mute:light-dark(#566068,#a3adb3);--line:light-dark(#dfe3e3,#2a3439);--soft:light-dark(#f3f5f4,#172024);--brown:light-dark(#b0612a,#d98a4e);--blue:light-dark(#1d64a8,#6aa9e6);--green:light-dark(#2f7a45,#6cc287)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:8px}
+h3{font-size:22px}
+a{color:var(--blue)}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 28px}
+svg text{font-family:"Barlow Semi Condensed",Barlow,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:10px max(5vw,16px)}
+nav b{font-family:"Barlow Semi Condensed";font-size:19px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:8px 0}
+nav a:hover,nav a:focus-visible{color:var(--blue)}
+@media(max-width:600px){nav .wrap{gap:0 16px}nav b{width:100%}}
+</style>
+<nav><div class="wrap"><b>M. Wahyu Al Ghifari</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{position:relative;border-bottom:1px solid var(--line);background:var(--bg)}
+.map{position:relative;height:clamp(520px,72vh,700px)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.tb{position:absolute;left:max(5vw,16px);top:clamp(24px,4vw,48px);width:min(470px,46%);background:var(--bg);border:1.5px solid var(--ink);padding:22px 24px 20px}
+.tb h1{font-size:clamp(36px,4.4vw,52px)}
+.tb .role{font-weight:600;color:var(--brown);margin:10px 0 12px;font-size:17px}
+.tb p{margin:0 0 16px;font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover,.btn:focus-visible{border-color:var(--blue);outline:none}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:18px;padding-top:14px;gap:8px}
+.facts b{display:block;font-family:"Barlow Semi Condensed";font-size:28px;line-height:1}
+.facts span{font-size:13px;color:var(--mute)}
+@media(max-width:820px){.map{height:auto}.tb{position:relative;left:auto;top:auto;width:auto;margin:20px 16px 0}.map .fig{position:relative;height:380px}}
+</style>
+<header class="hero">
+  <div class="map">
+    <div class="fig" style="position:absolute;inset:0"><svg id="topo" role="img" aria-label="Contour map with a survey traverse linking career stations from 2022 to 2026"></svg></div>
+    <div class="tb">
+      <h1>Muhammad Wahyu Al Ghifari</h1>
+      <div class="role">Geodesy &amp; Geomatics Engineer, ITB · Future Leader, PT SUCOFINDO</div>
+      <p><strong>I measure the ground accurately, then build the systems that keep projects on time.</strong> Drone and terrestrial survey, LiDAR and national mapping standards on one side; a live monitoring platform for certificates, projects, personnel and equipment on the other.</p>
+      <div class="cta"><a class="btn main" href="#projects">See projects</a><a class="btn" href="CV_Muhammad_Wahyu_Al_Ghifari.pdf" download>Download CV</a><a class="btn" href="https://www.linkedin.com/in/muhammad-wahyu-al-ghifari">LinkedIn</a></div>
+      <div class="facts"><div><b>2+ yrs</b><span>professional experience</span></div><div><b>4</b><span>international publications</span></div><div><b>3.72</b><span>bachelor's GPA, ITB</span></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.bring{background:var(--ink);color:var(--bg)}
+.bring .wrap{display:grid;grid-template-columns:minmax(0,3fr) repeat(3,minmax(0,3fr));gap:clamp(18px,3vw,40px);align-items:start}
+.bring h2{color:var(--bg);font-size:clamp(28px,3.4vw,38px)}
+.bring b{display:block;font-family:"Barlow Semi Condensed";font-size:21px;line-height:1.2;margin-bottom:6px;padding-top:10px;border-top:3px solid var(--brown)}
+.bring p{margin:0;font-size:15px;opacity:.86}
+@media(max-width:900px){.bring .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.bring .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bring">
+  <div class="wrap">
+    <h2>What I bring to energy projects</h2>
+    <div><b>Accurate ground truth</b><p>Cadastral survey at BPN, a 47 ha topographic survey, and two drone mapping projects led end to end: the base data that land acquisition, route and site planning depend on.</p></div>
+    <div><b>Data held to national standards</b><p>Helped update Indonesia's standards for photogrammetry, LiDAR, IFSAR and satellite mapping with BIG, and wrote the Terms of Reference that go with them.</p></div>
+    <div><b>Projects that don't slip</b><p>Initiated a platform that follows progress, cost and every deadline in one place, and warns the right people well before things slip.</p></div>
+  </div>
+</section>
+
+<style>
+.sys{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--brown);margin-bottom:8px}
+.player{background:#0d1b2e;border:1px solid var(--line);aspect-ratio:16/9}
+.player video{display:block;width:100%;height:100%}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+.gains{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.gains li{padding-left:18px;border-left:3px solid var(--blue)}
+.gains b{display:block;font-family:"Barlow Semi Condensed";font-size:19px;line-height:1.2}
+.gains span{font-size:15px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+@media(min-width:861px){.sys>div:last-child{position:sticky;top:76px}}
+@media(max-width:860px){.sys{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="lead">From field survey to digital systems: work where accuracy and deadlines both matter.</p>
+    <div class="sys">
+      <div>
+        <span class="tag">PT SUCOFINDO (Persero) · 2026</span>
+        <h3 style="font-size:28px">Reminder System: integrated project monitoring</h3>
+        <p>At the branch office, projects, personnel certifications and equipment calibrations were tracked by hand in separate places, so delays and expiries surfaced late. I initiated and built one platform that brings them together, and proposed it to branch management.</p>
+        <ul class="gains">
+          <li><b>One view of every project</b><span>Schedule, cost and risk at a glance, so management sees which projects need attention without opening them one by one.</span></li>
+          <li><b>Plan against reality</b><span>Progress compared with the plan, budget realization and billing followed through the project's life.</span></li>
+          <li><b>People and equipment ready</b><span>Who works on what, and when certifications and calibrations are due.</span></li>
+          <li><b>Early warnings, clear owners</b><span>Automatic reminders, follow-up tasks for each responsible unit, and a regular management report.</span></li>
+        </ul>
+        <p class="note">Built with AI-assisted development (Next.js, TypeScript, PostgreSQL). I defined the requirements, workflows and data, and led it to a live deployment.</p>
+      </div>
+      <div>
+        <div class="player"><video controls preload="metadata" playsinline poster="poster.jpg" src="demo.mp4">Your browser cannot play this video.</video></div>
+        <p class="cap">Product walkthrough, 4 min 44 s, narrated in Indonesian with subtitles. All figures, names and projects shown are demo data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.field{background:var(--soft)}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,28px)}
+.card{background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column}
+.card .pic{position:relative;height:190px;border-bottom:1px solid var(--line)}
+.card .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.card .tx{padding:16px 18px 20px}
+.card .tx p{margin:8px 0 0;font-size:15px}
+.card .tag{margin-bottom:4px}
+@media(max-width:900px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band field">
+  <div class="wrap">
+    <h2>Field &amp; geospatial work</h2>
+    <p class="lead">Mapping projects I led or contributed to, from flight planning to national standards.</p>
+    <div class="pg">
+      <article class="card">
+        <div class="pic"><svg id="drone" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-label="Drone flight lines over plantation blocks"></svg></div>
+        <div class="tx"><span class="tag">PT Riset Perkebunan Nusantara · 2025</span><h3>Aerial photogrammetry for plantation planning</h3><p>Led two drone mapping projects in South Kalimantan and East Java end to end: flight path planning, aerial acquisition, field verification, processing and final map products.</p></div>
+      </article>
+      <article class="card">
+        <div class="pic"><svg id="ets" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-label="Survey traverse with total station setups"></svg></div>
+        <div class="tx"><span class="tag">ITB Jatinangor · 2022</span><h3>Topographic survey of a 47-hectare campus</h3><p>Led a team of 5 surveyors using an electronic total station (ETS) and waterpass leveling to map the full 47 ha site.</p></div>
+      </article>
+      <article class="card">
+        <div class="pic"><svg id="std" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-label="Map sheet index grid with data sources"></svg></div>
+        <div class="tx"><span class="tag">PIDS · with BIG · 2024–2025</span><h3>National mapping standards</h3><p>Reviewed and updated national standards for photogrammetry, LiDAR, IFSAR and satellite imagery for the ILASPP land administration program, wrote Terms of Reference, and supervised spatial data delineation for the City of Bandung.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:10px;height:10px;transform:rotate(45deg);background:var(--brown);border:2px solid var(--bg)}
+.tl b{font-family:"Barlow Semi Condensed";font-size:20px;line-height:1.2}
+.tl em{font-style:normal;color:var(--mute);white-space:nowrap;font-size:15px}
+.tl span{grid-column:1/-1;font-size:15px;color:var(--mute)}
+.tl p{grid-column:1/-1;margin:4px 0 0;max-width:80ch}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr)}.tl em{grid-row:1}}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">State-owned enterprises, government institutions and research, in that order of recency.</p>
+    <ol class="tl">
+      <li><b>PT SUCOFINDO (Persero)</b><em>Jan 2026 – present</em><span>Future Leader Program · Jakarta</span><p>Business and market analysis, performance evaluation and management recommendations; initiated the Reminder System and Project Monitoring platform.</p></li>
+      <li><b>PT Riset Perkebunan Nusantara (PTPN Group)</b><em>May – Dec 2025</em><span>Production Division Staff &amp; Certification Division Staff · Bogor</span><p>Led field mapping and verification, managed spatial datasets across projects, and built Looker Studio dashboards for project monitoring.</p></li>
+      <li><b>Pusat Infrastruktur Data Spasial (PIDS)</b><em>Oct 2024 – Mar 2025</em><span>Standards and Technical Reviewer, then Engineering Staff · Bandung</span><p>National mapping standards and ToR with BIG; supervised spatial data processing and delineation.</p></li>
+      <li><b>Indonesian Air Force (TNI AU)</b><em>Jun – Aug 2024</em><span>Instructor, Desktop Cartography and GIS · Bandung</span><p>Designed and delivered GIS and cartography training for 40 military personnel.</p></li>
+      <li><b>LPDP-funded research</b><em>Jan – Dec 2024</em><span>Research Assistant · Bandung</span><p>Disaster data analysis, tsunami scenario simulation and economic impact assessment.</p></li>
+      <li><b>Badan Pertanahan Nasional (BPN)</b><em>Apr 2022 – Jan 2023</em><span>Surveyor intern · Bandung</span><p>Cadastral data collection and verification during the Jamika Village land census.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.res{background:var(--soft)}
+.rg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px)}
+.wave{position:relative;height:240px;background:var(--bg);border:1px solid var(--line)}
+.wave svg{position:absolute;inset:0;width:100%;height:100%}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:14px 0;border-top:1px solid var(--line)}
+.pubs li:first-child{border-top:0;padding-top:0}
+.pubs b{display:block;font-size:17px;line-height:1.3}
+.pubs span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.rg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band res" id="research">
+  <div class="wrap rg">
+    <div>
+      <h2>Research</h2>
+      <p class="lead" style="margin-bottom:18px">Probabilistic tsunami hazard and economic-loss modeling for Batukaras, a coastal tourism village, during my fast-track bachelor's and master's at ITB. Presented at the 3rd International Seminar on Earth Science and Technology (2024).</p>
+      <div class="wave"><svg id="wave" aria-label="Tsunami run-up over a coastal profile"></svg></div>
+    </div>
+    <ol class="pubs">
+      <li><b><a href="https://doi.org/10.5194/nhess-25-1057-2025">Probabilistic tsunami hazard analysis of Batukaras, a tourism village in Indonesia</a></b><span>Windupranata, Ghifari, et al. · Natural Hazards and Earth System Sciences, 2025</span></li>
+      <li><b><a href="https://doi.org/10.3390/geohazards6020018">Analysis of tsunami economic loss in tourism areas using a high-resolution tsunami run-up model</a></b><span>Windupranata, …, Al Ghifari, et al. · GeoHazards, 2025</span></li>
+      <li><b><a href="https://doi.org/10.1088/1755-1315/1472/1/012017">Economic loss analysis based on the PTHA method in Batukaras village</a></b><span>Ghifari, et al. · IOP Conf. Series: Earth and Environmental Science, 2025 · master's thesis</span></li>
+      <li><b><a href="https://doi.org/10.1088/1755-1315/1350/1/012026">Extreme wave probabilistic return value from 20-year spectral and empirical wave modeling, Pangandaran</a></b><span>Musa, …, Ghifari, et al. · IOP Conf. Series: Earth and Environmental Science, 2024</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}
+.sk h3{font-size:19px;padding-bottom:6px;border-bottom:2px solid var(--brown);margin-bottom:10px}
+.sk p{margin:0;font-size:15px}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.edu div{border:1px solid var(--line);padding:16px 18px}
+.edu b{font-family:"Barlow Semi Condensed";font-size:20px;display:block}
+.edu span{font-size:14px;color:var(--mute)}
+.certs{margin-top:28px}
+.certs h3{font-size:19px;margin-bottom:10px}
+.certs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.certs li{border-left:3px solid var(--brown);padding:2px 0 2px 12px}
+.certs b{display:block;font-size:16px;line-height:1.3}
+.certs span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.certs ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.certs ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sk,.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; education</h2>
+    <p class="lead">Tools I use in the field, at the desk and in code.</p>
+    <div class="sk">
+      <div><h3>Survey</h3><p>Electronic total station, GNSS, waterpass leveling, drone photogrammetry, cadastral survey, field verification.</p></div>
+      <div><h3>Geospatial software</h3><p>ArcGIS, QGIS, AutoCAD, Global Mapper, Agisoft, ENVI, Terrasolid (LiDAR), Australis, DJI software, Google Earth Engine.</p></div>
+      <div><h3>Data &amp; code</h3><p>Python, MATLAB, Visual Basic, SQL (PostgreSQL); spatial and statistical modeling, data visualization, Looker Studio dashboards.</p></div>
+      <div><h3>Web development</h3><p>Next.js, TypeScript, Prisma, Supabase, Vercel, built with AI-assisted development.</p></div>
+      <div><h3>Project control</h3><p>S-curve and Gantt scheduling, budget (RAB) and PAD monitoring, Terms of Reference, stakeholder reporting.</p></div>
+      <div><h3>Teaching &amp; leadership</h3><p>Trainer for cartography and GIS; assistant lecturer for four ITB courses, mentoring up to 88 students each; led a national geospatial competition division.</p></div>
+    </div>
+    <div class="edu">
+      <div><b>Master's, Geodesy &amp; Geomatics Engineering, ITB</b><span>2023 – 2024 · GPA 3.67 · Ganesha Talent Assistantship Scholarship · fast-track program</span></div>
+      <div><b>Bachelor of Geodesy &amp; Geomatics Engineering, ITB</b><span>2019 – 2023 · GPA 3.72 · Dean's Honor List (4 times)</span></div>
+    </div>
+    <div class="certs"><h3>Certifications</h3><ul><li><b>Data Analysis</b><span>MySkill · Oct 2025</span></li><li><b>LiDAR Data Processing</b><span>Terrasolid · May 2025</span></li><li><b>GIS Training, Trainer</b><span>ITB · Aug 2024</span></li><li><b>Desktop Cartography Training, Trainer</b><span>ITB · Jul 2024</span></li></ul></div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--ink);color:var(--bg)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.foot h2{color:var(--bg)}
+.foot p{margin:0;opacity:.85;max-width:56ch}
+.foot .cta .btn{border-color:var(--bg);color:var(--bg)}
+.foot .cta .btn.main{background:var(--bg);color:var(--ink)}
+.foot small{display:block;margin-top:28px;opacity:.65;font-size:13px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div><h2>Let's talk</h2><p>Open to roles in geospatial survey, spatial data management and project monitoring in the energy sector. Email: alghifariwahyu@gmail.com</p></div>
+    <div class="cta"><a class="btn main" href="mailto:alghifariwahyu@gmail.com">Email me</a><a class="btn" href="CV_Muhammad_Wahyu_Al_Ghifari.pdf" download>Download CV</a><a class="btn" href="https://www.linkedin.com/in/muhammad-wahyu-al-ghifari">LinkedIn</a></div>
+  </div>
+  <div class="wrap"><small>Muhammad Wahyu Al Ghifari · Updated December 2026</small></div>
+</footer>
+
+<script>
+{
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const ns=(t,a)=>{let s='<'+t;for(const k in a)s+=' '+k+'="'+a[k]+'"';return s+'/>'};
+
+// ---------- Topographic map with traverse ----------
+const topo=document.getElementById('topo');
+const peaks=[[.62,.38,1,.16],[.84,.66,.8,.14],[.42,.78,.55,.12],[.95,.2,.5,.1],[.2,.25,.35,.14],[.7,.92,.4,.1]];
+function hgt(x,y){let h=0;for(const[px,py,a,r]of peaks){const d=(x-px)**2+(y-py)**2;h+=a*Math.exp(-d/(2*r*r))}return h+.04*Math.sin(x*9)+.03*Math.cos(y*11+x*3)}
+function drawTopo(){
+  const W=topo.clientWidth,H=topo.clientHeight;if(!W||!H)return;
+  const brown=css('--brown'),blue=css('--blue'),ink=css('--ink'),line=css('--line'),bg=css('--bg');
+  const c=8,nx=Math.ceil(W/c)+1,ny=Math.ceil(H/c)+1,S=Math.max(W,H),g=[];
+  for(let j=0;j<ny;j++){g[j]=[];for(let i=0;i<nx;i++)g[j][i]=hgt(i*c/S,j*c/S)}
+  let out='';
+  // graticule
+  const step=W<520?110:150;
+  for(let x=step;x<W;x+=step)out+=ns('line',{x1:x,y1:0,x2:x,y2:H,stroke:line,'stroke-width':1});
+  for(let y=step;y<H;y+=step)out+=ns('line',{x1:0,y1:y,x2:W,y2:y,stroke:line,'stroke-width':1});
+  // contours by marching squares
+  const levels=[];for(let v=.1;v<1.15;v+=.07)levels.push(v);
+  levels.forEach((lv,k)=>{
+    let d='';
+    for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){
+      const a=g[j][i],b=g[j][i+1],cc=g[j+1][i+1],dd=g[j+1][i];
+      const idx=(a>lv)<<3|(b>lv)<<2|(cc>lv)<<1|(dd>lv);if(idx===0||idx===15)continue;
+      const x=i*c,y=j*c,t=(p,q)=>(lv-p)/(q-p);
+      const T=[x+c*t(a,b),y],R=[x+c,y+c*t(b,cc)],B=[x+c*t(dd,cc),y+c],L=[x,y+c*t(a,dd)];
+      const segs={1:[L,B],2:[B,R],3:[L,R],4:[T,R],5:[T,L,B,R],6:[T,B],7:[T,L],8:[T,L],9:[T,B],10:[T,R,L,B],11:[T,R],12:[L,R],13:[B,R],14:[L,B]}[idx];
+      for(let s=0;s<segs.length;s+=2)d+='M'+segs[s][0].toFixed(1)+' '+segs[s][1].toFixed(1)+'L'+segs[s+1][0].toFixed(1)+' '+segs[s+1][1].toFixed(1);
+    }
+    const idxC=k%5===0;
+    out+='<path d="'+d+'" fill="none" stroke="'+brown+'" stroke-opacity="'+(idxC?.9:.45)+'" stroke-width="'+(idxC?1.6:.9)+'"/>';
+  });
+  // river
+  out+='<path d="M'+W*.3+' '+H+'C'+W*.34+' '+H*.7+' '+W*.5+' '+H*.62+' '+W*.48+' '+H*.48+'S'+W*.36+' '+H*.2+' '+W*.44+' 0" fill="none" stroke="'+blue+'" stroke-width="3" stroke-opacity=".55"/>';
+  // traverse of career stations
+  const narrow=W<820;
+  const st=narrow
+    ?[[.1,.82,'2022','BPN'],[.3,.58,'2024','ITB · LPDP'],[.52,.3,'2025','PIDS · PTPN'],[.82,.5,'2026','SUCOFINDO','below']]
+    :[[.56,.86,'2022','BPN survey'],[.66,.6,'2024','ITB research · TNI AU'],[.78,.36,'2025','PIDS · PTPN mapping'],[.9,.6,'2026','SUCOFINDO','below']];
+  const pts=st.map(s=>[s[0]*W,s[1]*H]);
+  out+='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="'+ink+'" stroke-width="2" stroke-dasharray="7 5"/>';
+  pts.forEach((p,i)=>{
+    const [x,y]=p,lab=W<520?st[i][2]:st[i][2]+'  '+st[i][3];
+    out+='<path d="M'+x+' '+(y-11)+'L'+(x+10)+' '+(y+7)+'L'+(x-10)+' '+(y+7)+'Z" fill="'+bg+'" stroke="'+ink+'" stroke-width="2"/><circle cx="'+x+'" cy="'+(y+1)+'" r="2.2" fill="'+ink+'"/>';
+    const below=st[i][4]==='below',right=!below&&x<W*.86,tx=below?x:(right?x+16:x-16);
+    out+='<text x="'+tx+'" y="'+(below?y+30:y-12)+'" text-anchor="'+(below?'middle':right?'start':'end')+'" font-size="15" font-weight="700" fill="'+ink+'" style="paint-order:stroke;stroke:'+bg+';stroke-width:5px">'+lab+'</text>';
+  });
+  // north arrow and scale bar
+  const nxp=W-46,nyp=H-96;
+  out+='<path d="M'+nxp+' '+nyp+'l10 28l-10 -7l-10 7z" fill="'+ink+'"/><text x="'+nxp+'" y="'+(nyp-6)+'" text-anchor="middle" font-size="14" font-weight="700" fill="'+ink+'">N</text>';
+  const sx=W-196,sy=H-30;
+  for(let i=0;i<4;i++)out+=ns('rect',{x:sx+i*40,y:sy,width:40,height:7,fill:i%2?bg:ink,stroke:ink,'stroke-width':1});
+  out+='<text x="'+sx+'" y="'+(sy-6)+'" font-size="13" fill="'+ink+'">0</text><text x="'+(sx+160)+'" y="'+(sy-6)+'" font-size="13" text-anchor="end" fill="'+ink+'">4 yrs</text>';
+  topo.innerHTML=out;
+}
+const roTopo=new ResizeObserver(drawTopo);roTopo.observe(topo);
+
+// ---------- Card pictures ----------
+function cards(){
+  const green=css('--green'),brown=css('--brown'),blue=css('--blue'),ink=css('--ink'),soft=css('--soft'),bg=css('--bg'),line=css('--line');
+  // drone: plantation blocks + lawnmower flight lines
+  let d='<rect width="400" height="190" fill="'+soft+'"/>';
+  let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+  for(let bx=0;bx<4;bx++)for(let by=0;by<2;by++){
+    const x0=bx*100+6,y0=by*95+6;
+    d+='<rect x="'+x0+'" y="'+y0+'" width="88" height="83" fill="'+green+'" fill-opacity="'+(.12+r()*.12)+'"/>';
+    for(let i=0;i<5;i++)for(let j=0;j<5;j++)d+='<circle cx="'+(x0+10+i*17+(j%2)*6)+'" cy="'+(y0+10+j*16)+'" r="'+(4+r()*2).toFixed(1)+'" fill="'+green+'" fill-opacity=".55"/>';
+  }
+  let p='M30 24';for(let k=0;k<6;k++){const yy=24+k*28;p+=(k%2?'L30 ':'L370 ')+yy+(k<5?(k%2?'L30 ':'L370 ')+(yy+28):'')}
+  d+='<path d="'+p+'" fill="none" stroke="'+blue+'" stroke-width="2.5" stroke-dasharray="6 4"/>';
+  d+='<g transform="translate(370 164)"><rect x="-9" y="-3" width="18" height="6" rx="2" fill="'+ink+'"/><circle cx="-13" cy="-6" r="6" fill="none" stroke="'+ink+'" stroke-width="2"/><circle cx="13" cy="-6" r="6" fill="none" stroke="'+ink+'" stroke-width="2"/></g>';
+  document.getElementById('drone').innerHTML=d;
+  // ets: traverse polygon with setups
+  let e='<rect width="400" height="190" fill="'+soft+'"/>';
+  for(let k=0;k<6;k++)e+='<path d="M-10 '+(150-k*18)+'C120 '+(120-k*22)+' 260 '+(175-k*20)+' 410 '+(120-k*18)+'" fill="none" stroke="'+brown+'" stroke-opacity="'+(k%5?.4:.8)+'" stroke-width="'+(k%5?1:1.6)+'"/>';
+  const tp=[[60,140],[140,60],[250,48],[340,96],[300,160],[150,166]];
+  e+='<polygon points="'+tp.map(q=>q.join(',')).join(' ')+'" fill="none" stroke="'+ink+'" stroke-width="2"/>';
+  tp.forEach(q=>{e+='<path d="M'+q[0]+' '+(q[1]-9)+'l8 14h-16z" fill="'+bg+'" stroke="'+ink+'" stroke-width="2"/>'});
+  e+='<text x="200" y="112" text-anchor="middle" font-size="26" font-weight="700" fill="'+ink+'" style="paint-order:stroke;stroke:'+soft+';stroke-width:5px">47 ha</text>';
+  document.getElementById('ets').innerHTML=e;
+  // standards: sheet index grid with sources
+  let g='<rect width="400" height="190" fill="'+soft+'"/>';
+  for(let i=0;i<8;i++)for(let j=0;j<4;j++){const on=(i+j*3)%5===0;g+='<rect x="'+(8+i*48)+'" y="'+(8+j*44)+'" width="44" height="40" fill="'+(on?blue:bg)+'" fill-opacity="'+(on?.25:1)+'" stroke="'+line+'"/>'}
+  const lab=['Photogrammetry','LiDAR','IFSAR','Satellite'];
+  lab.forEach((t,i)=>{g+='<text x="'+(20+i*96)+'" y="'+(32+(i%2)*92)+'" font-size="15" font-weight="700" fill="'+ink+'" style="paint-order:stroke;stroke:'+bg+';stroke-width:5px">'+t+'</text>'});
+  document.getElementById('std').innerHTML=g;
+}
+cards();
+
+// ---------- Tsunami run-up profile ----------
+const wave=document.getElementById('wave');
+function drawWave(){
+  const W=wave.clientWidth,H=wave.clientHeight;if(!W)return;
+  const blue=css('--blue'),brown=css('--brown'),ink=css('--ink'),bg=css('--bg'),mute=css('--mute');
+  const sea=H*.62,land=t=>H*.95-t*H*.55;
+  let lp='M'+W*.45+' '+H;for(let i=0;i<=20;i++){const x=W*.45+i/20*W*.55;lp+='L'+x.toFixed(1)+' '+(land(i/20)+Math.sin(i)*3).toFixed(1)}
+  lp+='L'+W+' '+H+'Z';
+  let o='<rect x="0" y="'+sea+'" width="'+W+'" height="'+(H-sea)+'" fill="'+blue+'" fill-opacity=".18"/>';
+  o+='<path d="M0 '+(sea-4)+'C'+W*.2+' '+(sea-6)+' '+W*.32+' '+(sea-60)+' '+W*.5+' '+(sea-52)+'S'+W*.66+' '+(H*.42)+' '+W*.72+' '+(H*.44)+'" fill="none" stroke="'+blue+'" stroke-width="3"/>';
+  o+='<path d="'+lp+'" fill="'+brown+'" fill-opacity=".35" stroke="'+brown+'" stroke-width="1.5"/>';
+  const rx=W*.72,ry=H*.44;
+  o+='<line x1="'+rx+'" y1="'+ry+'" x2="'+rx+'" y2="'+(H-6)+'" stroke="'+ink+'" stroke-dasharray="4 4"/>';
+  o+='<text x="'+(rx+8)+'" y="'+(ry-12)+'" text-anchor="start" font-size="14" font-weight="700" fill="'+ink+'" style="paint-order:stroke;stroke:'+bg+';stroke-width:4px">Run-up limit</text>';
+  o+='<text x="12" y="'+(sea+24)+'" font-size="13" fill="'+mute+'">Sea</text>';
+  o+='<text x="'+(W-12)+'" y="'+(H-14)+'" text-anchor="end" font-size="13" fill="'+ink+'" style="paint-order:stroke;stroke:'+bg+';stroke-width:4px">Batukaras coast</text>';
+  wave.innerHTML=o;
+}
+const roWave=new ResizeObserver(drawWave);roWave.observe(wave);
+
+// redraw on theme change
+const moTheme=new MutationObserver(()=>{drawTopo();drawWave();cards()});
+moTheme.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{drawTopo();drawWave();cards()});
+}
+</script>
+</body>
+</html>
